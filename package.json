@@ -39,7 +39,7 @@
     "next": "^16.1.7",
     "next-mdx-remote": "^6.0.0",
     "react": "19.2.4",
-    "react-dom": "19.2.4",
+    "react-dom": "19.2.5",
     "remark-gfm": "4.0.1",
     "swr": "^2.4.1",
     "tailwind-merge": "^3.5.0"
